@@ -26,6 +26,7 @@ for index, row in df.iterrows():
 # Add totals to our data
 df['total'] = totals
 print(df)
+print("files load into the github")
 # Display with formatted totals
 print("Sales Data:")
 for index, row in df.iterrows():
